@@ -1,0 +1,36 @@
+{
+    "file_name": "carcinoma-breast.pdf",
+    "total_pages": 6,
+    "pages": [
+        {
+            "page_number": 1,
+            "total_paragraphs": 0,
+            "paragraphs": []
+        },
+        {
+            "page_number": 2,
+            "total_paragraphs": 0,
+            "paragraphs": []
+        },
+        {
+            "page_number": 3,
+            "total_paragraphs": 0,
+            "paragraphs": []
+        },
+        {
+            "page_number": 4,
+            "total_paragraphs": 0,
+            "paragraphs": []
+        },
+        {
+            "page_number": 5,
+            "total_paragraphs": 0,
+            "paragraphs": []
+        },
+        {
+            "page_number": 6,
+            "total_paragraphs": 0,
+            "paragraphs": []
+        }
+    ]
+}
